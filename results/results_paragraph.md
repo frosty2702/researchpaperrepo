@@ -1,0 +1,5 @@
+# Results Section
+
+## Pilot Few-Shot Evaluation
+
+To validate the feasibility of prototype-based few-shot learning for financial text understanding, we conducted a pilot episodic evaluation on the Financial PhraseBank dataset. Using FinBERT embeddings and a prototypical classifier, we evaluated 1-shot, 3-shot, and 5-shot configurations across multiple episodes. As shown in Table I, the model demonstrates stable performance across different shot settings, indicating that meaningful class representations can be formed even with limited labeled data. Minor variance across shot settings is expected due to episodic sampling and limited query set size; similar behavior has been observed in prior few-shot learning studies. These results serve as preliminary validation rather than optimized benchmark performance.
